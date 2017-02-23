@@ -1,1 +1,1 @@
-jgjgh
+Masquerades Adafruit IMU code is very easy to use to get rotation call `imu.getHeading();` to get roll call `imu.getRoll();``imu.getPitch();`
