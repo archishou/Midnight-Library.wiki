@@ -1,1 +1,1 @@
-Masquerades Adafruit IMU code is very easy to use to get rotation call `imu.getHeading();` to get roll call `imu.getRoll();``imu.getPitch();`
+Masquerades Adafruit IMU code is very easy to use to get rotation call `imu.getHeading();` to get roll call `imu.getRoll();``imu.getPitch();` and to put any angle from a scale of -180 to 180 instead of 0 to 360 call the `imbue.adjustAngle();`
