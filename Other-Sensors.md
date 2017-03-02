@@ -1,0 +1,1 @@
+For all other Sensors you can create them just as you did with all other hardware and whatever data or things you may need to do just type the name of that hardware and the method will pop up in auto correct.
